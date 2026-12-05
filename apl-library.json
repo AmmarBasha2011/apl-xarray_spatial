@@ -1,0 +1,20 @@
+{
+  "name": "xarray_spatial",
+  "package": "xarray-spatial",
+  "version": "1.0.0",
+  "title": "مكتبة xarray_spatial — مكتبة xrspatial للغة APL للغة APL",
+  "description": "مكتبة xrspatial للغة APL. كلمات عربية للغة APL تلف حزمة xrspatial.",
+  "entry": "xarray_spatial_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xarray-spatial"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xarray_spatial"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xarray_spatial"
+}
